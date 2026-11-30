@@ -901,6 +901,21 @@
       }
     },
     {
+      "uuid": "uDxC0CYXTe6n1zvw3DZz0w==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-11-30T10:02:18Z",
+      "timezone": "Europe/Moscow",
+      "duration": 39,
+      "participants": [
+        "Евгения Генрих",
+        "Эдуард Ильдарханов",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-11-30-1302-bbm-status-meeting",
+      "description": "На совещании обсуждалась концепция телесериала, посвященного медицинским случаям."
+    },
+    {
       "uuid": "MzSxX32XQ8GYblSwmHEXQg==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
