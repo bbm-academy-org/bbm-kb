@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "meetings": [
+    {
+      "uuid": "9W2YURgJRbaaUHqNcp3lOA==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-01T06:59:13Z",
+      "timezone": "Europe/Moscow",
+      "duration": 114,
+      "participants": [
+        "Alexandr Gorbunov",
+        "Anton Sidorov",
+        "iPhone (Екатерина)",
+        "Petr Guryanov",
+        "Julia Tarasenko",
+        "Dobroyar (Igor)",
+        "Эдуард Ильдарханов",
+        "Ильдарханова",
+        "Natalia"
+      ],
+      "base": "2026-12-01-0959-bbm-status-meeting",
+      "description": "Это была встреча команды по проекту под названием «Bibiem», на которой члены команды представились и обсудили подходы к управлению проектом."
+    }
+  ]
+}
