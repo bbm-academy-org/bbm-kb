@@ -27,6 +27,26 @@
       }
     },
     {
+      "uuid": "iP8UI4llReC7cftQmtebKw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-02T06:59:21Z",
+      "timezone": "Europe/Moscow",
+      "duration": 32,
+      "participants": [
+        "Natalia",
+        "Anton Sidorov",
+        "Julia Tarasenko",
+        "Эдуард Ильдарханов",
+        "Petr Guryanov",
+        "Ильдарханова",
+        "Евгения Генрих",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-12-02-0959-bbm-status-meeting",
+      "description": "На встрече обсуждались правовые и нормативные проблемы, связанные с работой с подрядчиками и фрилансерами из ЕС, в частности, касающиеся санкций и…"
+    },
+    {
       "uuid": "eT3/wdKsT3SX/lGOOTnxAw==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
