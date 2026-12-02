@@ -25,6 +25,24 @@
         "id": "2RZqOzQRHsw",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "eT3/wdKsT3SX/lGOOTnxAw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-02T07:59:22Z",
+      "timezone": "Europe/Moscow",
+      "duration": 83,
+      "participants": [
+        "Anton Sidorov",
+        "Julia Tarasenko",
+        "Petr Guryanov",
+        "iPhone (Екатерина)",
+        "Эдуард Ильдарханов",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-02-1059-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено обсуждению роли и вознаграждения Петра Гурьянова в команде, а также широкому обсуждению его вклада,…"
     }
   ]
 }
