@@ -71,6 +71,20 @@
         "id": "BP76_w5RPvI",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "fK8ttrGbRcqncZfCBsT7dw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-03T03:52:18Z",
+      "timezone": "Europe/Moscow",
+      "duration": 9,
+      "participants": [
+        "Julia Tarasenko",
+        "Anton Sidorov"
+      ],
+      "base": "2026-12-03-0652-bbm-status-meeting",
+      "description": "На встрече обсуждались платежные процессы и системы финансового учета в их организациях."
     }
   ]
 }
