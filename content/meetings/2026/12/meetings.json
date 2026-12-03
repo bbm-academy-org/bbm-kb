@@ -91,6 +91,27 @@
       }
     },
     {
+      "uuid": "jMntcFuGTWq84BUQw4MI+Q==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-03T06:59:41Z",
+      "timezone": "Europe/Moscow",
+      "duration": 43,
+      "participants": [
+        "Anton Sidorov",
+        "iPhone (Екатерина)",
+        "Petr Guryanov",
+        "Julia Tarasenko",
+        "Эдуард Ильдарханов",
+        "Ильдарханова",
+        "Alexandr Gorbunov",
+        "Андрей",
+        "Евгения Генрих"
+      ],
+      "base": "2026-12-03-0959-bbm-status-meeting",
+      "description": "На встрече обсуждались вопросы, касающиеся хода реализации проекта и трудовых договоров и соблюдения правовых норм."
+    },
+    {
       "uuid": "+rmBFw+JSLOMXjLcboV9Og==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
