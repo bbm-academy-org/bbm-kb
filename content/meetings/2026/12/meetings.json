@@ -89,6 +89,20 @@
         "id": "VffCGan-QUs",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "zfhcCXwMRkukIcnmAIlqFw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-03T14:19:15Z",
+      "timezone": "Europe/Moscow",
+      "duration": 39,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "guram"
+      ],
+      "base": "2026-12-03-1719-bbm-status-meeting",
+      "description": "Эдуард Ильдарханов представил новую инициативу медицинского образования по созданию цифровой академии, ориентированной на клиническую ортобиологию,…"
     }
   ]
 }
