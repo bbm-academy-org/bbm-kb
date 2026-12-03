@@ -91,6 +91,24 @@
       }
     },
     {
+      "uuid": "+rmBFw+JSLOMXjLcboV9Og==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-03T07:56:41Z",
+      "timezone": "Europe/Moscow",
+      "duration": 63,
+      "participants": [
+        "Anton Sidorov",
+        "Julia Tarasenko",
+        "Petr Guryanov",
+        "BBM Academy",
+        "Эдуард Ильдарханов",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-03-1056-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено финансовому учету и управлению бюджетом проекта «Докторская школа», а Антон Сидоров представил панель…"
+    },
+    {
       "uuid": "zfhcCXwMRkukIcnmAIlqFw==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
