@@ -156,6 +156,21 @@
       }
     },
     {
+      "uuid": "1aTeCjLMROas5j5JUkNf3g==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-04T11:59:16Z",
+      "timezone": "Europe/Moscow",
+      "duration": 31,
+      "participants": [
+        "Вадим Назаров",
+        "Ильдарханова",
+        "Эдуард Ильдарханов"
+      ],
+      "base": "2026-12-04-1459-bbm-status-meeting",
+      "description": "Встреча стала вступительным интервью Вадима Назарова с командой стартапов, представленной Ильдархановой и Эдуардом."
+    },
+    {
       "uuid": "FULKeHGRQa6t4AhQhR67dg==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
