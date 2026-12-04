@@ -156,6 +156,21 @@
       }
     },
     {
+      "uuid": "7tvz6zPNSsavPb6xbGBHGg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-04T09:38:59Z",
+      "timezone": "Europe/Moscow",
+      "duration": 84,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "олег",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-04-1238-bbm-status-meeting",
+      "description": "Эдуард Ильдарханов представил Олегу Николаевичу новый медицинский образовательный проект под названием «Проект биологии торта» и «Цифровая академия»,…"
+    },
+    {
       "uuid": "1aTeCjLMROas5j5JUkNf3g==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
