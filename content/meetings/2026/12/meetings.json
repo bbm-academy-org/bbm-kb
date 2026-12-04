@@ -154,6 +154,20 @@
         "id": "LRN5D66g8E8",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "FULKeHGRQa6t4AhQhR67dg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-04T13:42:26Z",
+      "timezone": "Europe/Moscow",
+      "duration": 33,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Ельцин Александр Геннадьевич"
+      ],
+      "base": "2026-12-04-1642-bbm-status-meeting",
+      "description": "На этой встрече состоялась дискуссия Эдуарда Ильдарханова и Ельцина Александра Геннадьевича о предлагаемой цифровой платформе медицинского…"
     }
   ]
 }
