@@ -217,6 +217,22 @@
       "description": "На этой встрече состоялась дискуссия Эдуарда Ильдарханова и Ельцина Александра Геннадьевича о предлагаемой цифровой платформе медицинского…"
     },
     {
+      "uuid": "6h+6KKB9Q1WAAfi3Cfc/ZA==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-05T12:30:43Z",
+      "timezone": "Europe/Moscow",
+      "duration": 55,
+      "participants": [
+        "Ильдарханова",
+        "Ibrokhimsho Abduchaborov",
+        "Alexandr Gorbunov",
+        "Эдуард Ильдарханов"
+      ],
+      "base": "2026-12-05-1530-bbm-status-meeting",
+      "description": "Эта встреча представляла собой интервью и дискуссию между Илдархановой, Иброхимшо Абдучаборовым (также называемым Эдвардом) и другими членами команды…"
+    },
+    {
       "uuid": "8tHGVIbTShKjpzSCMPdAAA==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
