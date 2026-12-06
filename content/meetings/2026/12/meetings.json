@@ -275,6 +275,21 @@
         "id": "8fp7cO3TVGs",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "TV6e4H9HTn2+NVrR66Lxmw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-06T13:28:44Z",
+      "timezone": "Europe/Moscow",
+      "duration": 80,
+      "participants": [
+        "Зубков",
+        "Эдуард Ильдарханов",
+        "Эдуард И"
+      ],
+      "base": "2026-12-06-1628-bbm-status-meeting",
+      "description": "На встрече обсуждались вопросы развития цифровой медицинской академии и вымышленного образовательного сериала «Dr."
     }
   ]
 }
