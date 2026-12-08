@@ -276,6 +276,21 @@
       "description": "На встрече обсуждались вопросы развития цифровой медицинской академии и вымышленного образовательного сериала «Dr."
     },
     {
+      "uuid": "6W//duAQTbWp5Z1DtjQR/w==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-07T14:01:06Z",
+      "timezone": "Europe/Moscow",
+      "duration": 7,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Ильдарханова",
+        "Alexandr Gorbunov"
+      ],
+      "base": "2026-12-07-1701-bbm-status-meeting",
+      "description": "На встрече обсуждалось решение технических вопросов аудио и связи между участниками."
+    },
+    {
       "uuid": "q4pmgRZORrSeSgTKVSgK9g==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
