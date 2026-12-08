@@ -11,6 +11,13 @@
 #     timezone: <IANA, напр. Europe/Moscow>
 
 members:
+  # Telegram onboarding a701dbcc2340468b84d8e2e71b259ee2
+  - id: member-tt
+    name: "Тест Тестович"
+    role: "Тестовая роль"
+    email: tt@bbm.academy
+    status: active
+    timezone: Europe/Moscow  # подтвердить с участником
   - id: anton-sidorov
     name: Антон Сидоров
     role: Tech Lead / System Architect  # IT-архитектура, продукт, бизнес-моделирование, AI-агенты
