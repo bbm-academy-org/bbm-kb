@@ -356,6 +356,26 @@
       }
     },
     {
+      "uuid": "tTLPjSiFTsiY5YXhUpbW9Q==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-08T06:59:23Z",
+      "timezone": "Europe/Moscow",
+      "duration": 60,
+      "participants": [
+        "Julia Tarasenko",
+        "Anton Sidorov",
+        "Petr Guryanov",
+        "Эдуард Ильдарханов",
+        "Dobroyar (Igor)",
+        "Ильдарханова",
+        "Евгения Генрих",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-12-08-0959-bbm-status-meeting",
+      "description": "Основное внимание на этом совещании было уделено обновлению статуса проекта и обсуждению внедрения теории командных ролей Белбина для улучшения…"
+    },
+    {
       "uuid": "4yHUFOJJS9O/zvlbhLipaQ==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
