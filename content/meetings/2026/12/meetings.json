@@ -276,6 +276,27 @@
       "description": "На встрече обсуждались вопросы развития цифровой медицинской академии и вымышленного образовательного сериала «Dr."
     },
     {
+      "uuid": "iIiq3DZYSmqmxjZ79KV6Yg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-07T06:59:13Z",
+      "timezone": "Europe/Moscow",
+      "duration": 75,
+      "participants": [
+        "Julia Tarasenko",
+        "Anton Sidorov",
+        "Petr Guryanov",
+        "Эдуард Ильдарханов",
+        "Alexandr Gorbunov",
+        "Ильдарханова",
+        "iPhone (Екатерина)",
+        "Евгения Генрих",
+        "Ibrokhimsho Abduchaborov"
+      ],
+      "base": "2026-12-07-0959-bbm-status-meeting",
+      "description": "На этой встрече обсуждалось развитие платформы медицинского образования под названием Digital Academy, специально ориентированной на создание новой…"
+    },
+    {
       "uuid": "QNYeQ1WYT46zR7njih+5FA==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
