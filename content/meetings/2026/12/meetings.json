@@ -354,6 +354,22 @@
         "id": "0K1x4EnQBG0",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "4yHUFOJJS9O/zvlbhLipaQ==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-08T08:00:37Z",
+      "timezone": "Europe/Moscow",
+      "duration": 143,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Anton Sidorov",
+        "iPhone (Екатерина)",
+        "Alexandr Gorbunov"
+      ],
+      "base": "2026-12-08-1100-bbm-status-meeting",
+      "description": "На совещании обсуждалась разработка калькуляторной системы управления взаимодействием фармацевтической рекламы и доставкой контента."
     }
   ]
 }
