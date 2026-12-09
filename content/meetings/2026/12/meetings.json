@@ -436,6 +436,21 @@
       }
     },
     {
+      "uuid": "mwmAbJH+Rz+0kkVAsjtD+Q==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-09T09:10:46Z",
+      "timezone": "Europe/Moscow",
+      "duration": 6,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "iPhone (Екатерина)",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-09-1210-bbm-status-meeting",
+      "description": "Разговор представлял собой фрагментарную дискуссию между Эдуардом, iPhone (Екатерина) и Ильдархановой."
+    },
+    {
       "uuid": "LP1wkH2XRj2N2gvQtx3u4w==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
