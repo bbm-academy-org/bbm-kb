@@ -436,6 +436,26 @@
       }
     },
     {
+      "uuid": "LOY0EcXLRlKC2EYN37Thhg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-09T06:58:50Z",
+      "timezone": "Europe/Moscow",
+      "duration": 34,
+      "participants": [
+        "Anton Sidorov",
+        "Petr Guryanov",
+        "Julia Tarasenko",
+        "Эдуард Ильдарханов",
+        "Ильдарханова",
+        "Alexandr Gorbunov",
+        "Евгения Генрих",
+        "Ника"
+      ],
+      "base": "2026-12-09-0958-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено обновлению статуса проекта и координации задач между членами команды."
+    },
+    {
       "uuid": "mwmAbJH+Rz+0kkVAsjtD+Q==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
