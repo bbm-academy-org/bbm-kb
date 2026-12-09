@@ -434,6 +434,21 @@
         "id": "eWB2hfyzC-4",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "LP1wkH2XRj2N2gvQtx3u4w==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-09T10:16:53Z",
+      "timezone": "Europe/Moscow",
+      "duration": 100,
+      "participants": [
+        "iPhone (Екатерина)",
+        "Эдуард Ильдарханов",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-09-1316-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено обсуждению внедрения единой системы сервера и баз данных для управления контентом, ролями и доступом к…"
     }
   ]
 }
