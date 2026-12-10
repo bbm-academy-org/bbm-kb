@@ -496,6 +496,27 @@
         "id": "47NTHZEWkmI",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "L1S5GRFiT9ibUzN5yXvuKg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-10T06:58:58Z",
+      "timezone": "Europe/Moscow",
+      "duration": 177,
+      "participants": [
+        "Julia Tarasenko",
+        "Anton Sidorov",
+        "Petr Guryanov",
+        "Ильдарханова",
+        "Alexandr Gorbunov",
+        "Евгения Генрих",
+        "Эдуард Ильдарханов",
+        "iPhone (Екатерина)",
+        "Екатерина"
+      ],
+      "base": "2026-12-10-0958-bbm-status-meeting",
+      "description": "На встрече обсуждались финансовое положение проекта, ход разработки продукта и структура команды."
     }
   ]
 }
