@@ -541,6 +541,23 @@
       ],
       "base": "2026-12-11-0957-osoznanie-evolyutsionnoy-tseli",
       "description": "На встрече обсуждались вопросы окончательного определения эволюционных целей команды и решения внутренних проблем, связанных с бюджетом и ролями."
+    },
+    {
+      "uuid": "JaVH7BDkSGWAM9v0VOd/Xg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-11T11:59:21Z",
+      "timezone": "Europe/Moscow",
+      "duration": 102,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Anton Sidorov",
+        "Ильдарханова",
+        "Alexandr Gorbunov",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-12-11-1459-bbm-status-meeting",
+      "description": "На встрече обсуждался внутренний конфликт в команде, связанный с ролью Питера, его вознаграждением и производительностью."
     }
   ]
 }
