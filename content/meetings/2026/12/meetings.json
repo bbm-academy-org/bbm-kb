@@ -521,6 +521,26 @@
         "id": "S474P0OtWTg",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "KzTlyujlToeDDeTVbNV/Yg==",
+      "id": 82177582106,
+      "topic": "Осознание эволюционной цели",
+      "start_time": "2026-12-11T06:57:11Z",
+      "timezone": "Europe/Moscow",
+      "duration": 116,
+      "participants": [
+        "Alexandr Gorbunov",
+        "Anton Sidorov",
+        "Julia Tarasenko",
+        "Petr Guryanov",
+        "Эдуард Ильдарханов",
+        "Dobroyar (Igor)",
+        "Ильдарханова",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-12-11-0957-osoznanie-evolyutsionnoy-tseli",
+      "description": "На встрече обсуждались вопросы окончательного определения эволюционных целей команды и решения внутренних проблем, связанных с бюджетом и ролями."
     }
   ]
 }
