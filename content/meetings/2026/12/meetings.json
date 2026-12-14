@@ -564,6 +564,25 @@
       }
     },
     {
+      "uuid": "BmcpFlnsTfOTtr1dA/obsQ==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-14T06:59:10Z",
+      "timezone": "Europe/Moscow",
+      "duration": 39,
+      "participants": [
+        "Julia Tarasenko",
+        "Anton Sidorov",
+        "Petr Guryanov",
+        "Ильдарханова",
+        "Alexandr Gorbunov",
+        "Эдуард Ильдарханов",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-12-14-0959-bbm-status-meeting",
+      "description": "На встрече обсуждались структура команды, роли и планирование бюджета проекта Dr."
+    },
+    {
       "uuid": "TG9yPgDlSn29tm4CYCI1RQ==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
