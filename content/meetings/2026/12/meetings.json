@@ -610,6 +610,23 @@
       }
     },
     {
+      "uuid": "y9RBWtvtRyKwZn3Fu1+nag==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-16T06:59:22Z",
+      "timezone": "Europe/Moscow",
+      "duration": 35,
+      "participants": [
+        "iPhone (Екатерина)",
+        "Ильдарханова",
+        "Эдуард Ильдарханов",
+        "Anton Sidorov",
+        "Alexandr Gorbunov"
+      ],
+      "base": "2026-12-16-0959-bbm-status-meeting",
+      "description": "На встрече обсуждались бюджет проекта, структура команды и переход старой команды на новую платформу."
+    },
+    {
       "uuid": "5sqimL3ITviYWQTbL2Rw3A==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
