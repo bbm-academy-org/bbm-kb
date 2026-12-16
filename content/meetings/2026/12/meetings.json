@@ -608,6 +608,23 @@
         "id": "vBQ00-d5wZQ",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "5sqimL3ITviYWQTbL2Rw3A==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-16T07:59:03Z",
+      "timezone": "Europe/Moscow",
+      "duration": 15,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Anton Sidorov",
+        "iPhone (Екатерина)",
+        "Alexandr Gorbunov",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-16-1059-bbm-status-meeting",
+      "description": "На встрече обсуждалась игровая концепция, включающая платформу для создания контента с образовательными элементами."
     }
   ]
 }
