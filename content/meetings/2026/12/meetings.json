@@ -650,6 +650,22 @@
         "id": "t0WPWuT7Oa0",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "zdu/plumS8SdZ0H8ecoVyQ==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-17T13:47:54Z",
+      "timezone": "Europe/Moscow",
+      "duration": 34,
+      "participants": [
+        "Alexandr Gorbunov",
+        "Ильдарханова",
+        "iPhone (Екатерина)",
+        "Эдуард Ильдарханов"
+      ],
+      "base": "2026-12-17-1647-bbm-status-meeting",
+      "description": "На встрече обсуждалась разработка курса клинической ортодонтии и связанного с ним веб-сайта/приложения."
     }
   ]
 }
