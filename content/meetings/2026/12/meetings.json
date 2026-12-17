@@ -652,6 +652,23 @@
       }
     },
     {
+      "uuid": "AosZ9vXeT9iLsdUL4Gu9MA==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-17T08:29:06Z",
+      "timezone": "Europe/Moscow",
+      "duration": 101,
+      "participants": [
+        "iPhone (Екатерина)",
+        "Anton Sidorov",
+        "Alexandr Gorbunov",
+        "Эдуард Ильдарханов",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-17-1129-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено презентации и обсуждению брендбука и системы визуальной идентичности для Бибием, предпринимательской среды."
+    },
+    {
       "uuid": "zdu/plumS8SdZ0H8ecoVyQ==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
