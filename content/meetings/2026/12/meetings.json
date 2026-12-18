@@ -712,6 +712,19 @@
         "id": "Bc76vkh6Ccc",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "qnn7h4PXQwaTUHGI4peDkQ==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-18T08:58:30Z",
+      "timezone": "Europe/Moscow",
+      "duration": 50,
+      "participants": [
+        "Ильдарханова"
+      ],
+      "base": "2026-12-18-1158-bbm-status-meeting",
+      "description": "Эта расшифровка разговора представляется фрагментарной и разрозненной, не имеющей четкой структуры или темы."
     }
   ]
 }
