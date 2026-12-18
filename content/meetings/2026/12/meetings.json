@@ -714,6 +714,22 @@
       }
     },
     {
+      "uuid": "/CxxQcMxRcG2nfL2T3N9eA==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-18T06:58:11Z",
+      "timezone": "Europe/Moscow",
+      "duration": 28,
+      "participants": [
+        "Alexandr Gorbunov",
+        "Ильдарханова",
+        "Anton Sidorov",
+        "Dobroyar (Igor)"
+      ],
+      "base": "2026-12-18-0958-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено обсуждению разработки и структуры образовательного приложения с особым акцентом на организацию контента и…"
+    },
+    {
       "uuid": "T2U0pIpRSz+TwlRXCxiwpg==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
