@@ -714,6 +714,19 @@
       }
     },
     {
+      "uuid": "T2U0pIpRSz+TwlRXCxiwpg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-18T08:24:26Z",
+      "timezone": "Europe/Moscow",
+      "duration": 31,
+      "participants": [
+        "Ильдарханова"
+      ],
+      "base": "2026-12-18-1124-bbm-status-meeting",
+      "description": "По-видимому, это интервью или разговор с Ильдархановой, врачом, специализирующимся на травматологии и ортопедии."
+    },
+    {
       "uuid": "qnn7h4PXQwaTUHGI4peDkQ==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
