@@ -766,6 +766,23 @@
         "id": "95dQnXPZsNw",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "UBNgO0wqSbaxxCZgaAlvDQ==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-21T06:57:34Z",
+      "timezone": "Europe/Moscow",
+      "duration": 21,
+      "participants": [
+        "Anton Sidorov",
+        "Евгения Генрих",
+        "Alexandr Gorbunov",
+        "iPhone (Екатерина)",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-21-0957-bbm-status-meeting",
+      "description": "На этом совещании основное внимание уделялось обновлению проекта и обсуждению контрактов с медицинскими специалистами, особенно в отношении участия…"
     }
   ]
 }
