@@ -789,6 +789,24 @@
       }
     },
     {
+      "uuid": "VoDT2+peQ5STMEPAvWVK9w==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-22T06:59:20Z",
+      "timezone": "Europe/Moscow",
+      "duration": 81,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Anton Sidorov",
+        "iPhone (Екатерина)",
+        "Alexandr Gorbunov",
+        "Ильдарханова",
+        "Dobroyar (Igor)"
+      ],
+      "base": "2026-12-22-0959-bbm-status-meeting",
+      "description": "Встреча была посвящена нескольким различным темам, начиная с личных новостей и обсуждения фитнес-клуба и сауны."
+    },
+    {
       "uuid": "USykaDkbRdGzGRAPcsHp0A==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
