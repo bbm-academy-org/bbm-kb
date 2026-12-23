@@ -11,6 +11,13 @@
 #     timezone: <IANA, напр. Europe/Moscow>
 
 members:
+  # Telegram onboarding 086c4f0c73724044a7aa0ec29465f9ec
+  - id: member-ek
+    name: "Ева Каниболоцкая"
+    role: "Редактор"
+    email: ek@bbm.academy
+    status: active
+    timezone: Europe/Moscow  # подтвердить с участником
   # Telegram onboarding a701dbcc2340468b84d8e2e71b259ee2
   - id: member-tt
     name: "Тест Тестович"
