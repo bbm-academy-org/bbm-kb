@@ -11,6 +11,13 @@
 #     timezone: <IANA, напр. Europe/Moscow>
 
 members:
+  # Telegram onboarding 3c7c2d9f9f91435488abd6f0c82e3072
+  - id: member-om
+    name: "Оксана Мазыкина"
+    role: "Контент-редактор"
+    email: om@bbm.academy
+    status: active
+    timezone: Europe/Moscow  # подтвердить с участником
   # Telegram onboarding 086c4f0c73724044a7aa0ec29465f9ec
   - id: member-ek
     name: "Ева Каниболоцкая"
