@@ -873,6 +873,23 @@
       }
     },
     {
+      "uuid": "JTkkud5MSKuMa7gOjjkaMg==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-25T10:58:15Z",
+      "timezone": "Europe/Moscow",
+      "duration": 50,
+      "participants": [
+        "Ильдарханова",
+        "Maksim Strakhov",
+        "олег",
+        "iPhone (Екатерина)",
+        "Денис Лурье"
+      ],
+      "base": "2026-12-25-1358-bbm-status-meeting",
+      "description": "В ходе встречи основное внимание было уделено разработке учебного контента для клинической ортобиологии, в частности обсуждению создания первого…"
+    },
+    {
       "uuid": "6HcClj02QVuYUdjdkRfqow==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
