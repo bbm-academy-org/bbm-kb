@@ -873,6 +873,23 @@
       }
     },
     {
+      "uuid": "GNKpGJcmRjuN85ZOreLMIA==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-25T09:29:10Z",
+      "timezone": "Europe/Moscow",
+      "duration": 85,
+      "participants": [
+        "Эдуард Ильдарханов",
+        "Anton Sidorov",
+        "Alexandr Gorbunov",
+        "iPhone (Екатерина)",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-25-1229-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено разработке комплексной образовательной платформы для медицинских работников, обсуждение которой было…"
+    },
+    {
       "uuid": "JTkkud5MSKuMa7gOjjkaMg==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
