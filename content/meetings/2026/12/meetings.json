@@ -871,6 +871,22 @@
         "id": "d4jaXT1zkLY",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "6HcClj02QVuYUdjdkRfqow==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-25T13:49:32Z",
+      "timezone": "Europe/Moscow",
+      "duration": 94,
+      "participants": [
+        "iPhone (Екатерина)",
+        "Ева Каниболоцкая",
+        "Екатерина",
+        "Ильдарханова"
+      ],
+      "base": "2026-12-25-1649-bbm-status-meeting",
+      "description": "На встрече обсуждались вопросы внедрения Евы Каниболоцкой в процесс контента и редактирования проекта Bibiem. iPhone (Екатерина) и Ильдарханова…"
     }
   ]
 }
