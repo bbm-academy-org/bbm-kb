@@ -955,6 +955,24 @@
         "id": "AodY8TCgjpk",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "ic90GTIoRNi5yexD3ZVUOw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-28T06:59:22Z",
+      "timezone": "Europe/Moscow",
+      "duration": 58,
+      "participants": [
+        "Anton Sidorov",
+        "iPhone (Екатерина)",
+        "Ильдарханова",
+        "Alexandr Gorbunov",
+        "Евгения Генрих",
+        "Эдуард Ильдарханов"
+      ],
+      "base": "2026-12-28-0959-bbm-status-meeting",
+      "description": "На встрече обсуждались инфографика продукта и игровая механика для платформы медицинского образования."
     }
   ]
 }
