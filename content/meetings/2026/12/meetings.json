@@ -979,6 +979,22 @@
       }
     },
     {
+      "uuid": "dhYev57VQ4KDKaO+mAB1sw==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-29T06:59:23Z",
+      "timezone": "Europe/Moscow",
+      "duration": 28,
+      "participants": [
+        "Alexandr Gorbunov",
+        "Anton Sidorov",
+        "Ильдарханова",
+        "Эдуард Ильдарханов"
+      ],
+      "base": "2026-12-29-0959-bbm-status-meeting",
+      "description": "Основное внимание на встрече было уделено обсуждению правовых и деловых проблем, в частности касающихся законов о рекламе для медицинских работников…"
+    },
+    {
       "uuid": "LWcgH/BTTiWOj7QjUhA79g==",
       "id": 88400586059,
       "topic": "BBM Status meeting",
