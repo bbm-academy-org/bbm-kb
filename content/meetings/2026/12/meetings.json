@@ -1018,6 +1018,21 @@
         "id": "XR10C7ziAaE",
         "source": "upload"
       }
+    },
+    {
+      "uuid": "uPH5Cd8cS5iPUz1naPGRlQ==",
+      "id": 88400586059,
+      "topic": "BBM Status meeting",
+      "start_time": "2026-12-30T06:59:33Z",
+      "timezone": "Europe/Moscow",
+      "duration": 37,
+      "participants": [
+        "Alexandr Gorbunov",
+        "Anton Sidorov",
+        "iPhone (Екатерина)"
+      ],
+      "base": "2026-12-30-0959-bbm-status-meeting",
+      "description": "На встрече обсуждались структура и внедрение системы образовательных фондов для медицинских работников, участники изучили способы сочетания различных…"
     }
   ]
 }
